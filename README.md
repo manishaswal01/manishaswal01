@@ -109,35 +109,22 @@ goal        : SDE / Software Developer Role
 
 <div align="center">
 
-### 🤖 Jarvis – AI Desktop Assistant
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/Jarvis)
+### 🍽️ Kundan's Restaurant – Restaurant Management System
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://kundans-restaurant.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/kundans-restaurant)
 
-**An AI-powered desktop assistant built using Python and local LLM technology.**
+**A full-stack restaurant management platform with QR-based ordering and multiple staff dashboards.**
 
-**Tech Stack:** `Python` `JavaScript` `HTML` `CSS` `Ollama` `PyAutoGUI`
+**Tech Stack:** `React.js` `TypeScript` `Node.js` `Express.js` `Prisma` `PostgreSQL` `Socket.IO`
 
-- 🧠 AI-based command processing using local LLMs.
-- 🎤 Voice and text-based interaction.
-- 💻 Desktop and system automation.
-- 🌐 Web-based frontend interface.
-- 🔍 Web search and information retrieval.
-- ⏰ Reminder and memory management system.
-
----
-
-### 🏆 Attend-Pro – Attendance Management System
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/attend-pro)
-
-**A full-stack employee attendance management application.**
-
-**Tech Stack:** `React.js` `Node.js` `Express.js` `PostgreSQL` `JWT`
-
-- 👥 Employee management with CRUD operations.
-- 🔐 Secure JWT authentication.
-- 👨‍💼 Role-based access control (Admin & Employee).
-- 📅 Employee check-in and check-out functionality.
-- 📊 Attendance record management.
-- ⚙️ RESTful APIs and modular backend architecture.
+- 📱 QR-based digital menu and table ordering.
+- 🍽️ Online food ordering and order tracking.
+- 👨‍💼 Admin dashboard for restaurant management.
+- 👨‍🍳 Dedicated kitchen, waiter and staff dashboards.
+- ⚡ Real-time order updates using Socket.IO.
+- 🧾 Digital billing and receipt generation.
+- ☁️ Cloudinary integration for image management.
+- 🚀 Deployed using Vercel, Render and Supabase.
 
 ---
 
@@ -158,22 +145,35 @@ goal        : SDE / Software Developer Role
 
 ---
 
-### 🍽️ Kundan's Restaurant – Restaurant Management System
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://kundans-restaurant.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/kundans-restaurant)
+### 🏆 Attend-Pro – Attendance Management System
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/attend-pro)
 
-**A full-stack restaurant management platform with QR-based ordering and multiple staff dashboards.**
+**A full-stack employee attendance management application.**
 
-**Tech Stack:** `React.js` `TypeScript` `Node.js` `Express.js` `Prisma` `PostgreSQL` `Socket.IO`
+**Tech Stack:** `React.js` `Node.js` `Express.js` `PostgreSQL` `JWT`
 
-- 📱 QR-based digital menu and table ordering.
-- 🍽️ Online food ordering and order tracking.
-- 👨‍💼 Admin dashboard for restaurant management.
-- 👨‍🍳 Dedicated kitchen, waiter and staff dashboards.
-- ⚡ Real-time order updates using Socket.IO.
-- 🧾 Digital billing and receipt generation.
-- ☁️ Cloudinary integration for image management.
-- 🚀 Deployed using Vercel, Render and Supabase.
+- 👥 Employee management with CRUD operations.
+- 🔐 Secure JWT authentication.
+- 👨‍💼 Role-based access control (Admin & Employee).
+- 📅 Employee check-in and check-out functionality.
+- 📊 Attendance record management.
+- ⚙️ RESTful APIs and modular backend architecture.
+
+---
+
+### 🤖 Jarvis – AI Desktop Assistant
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/Jarvis)
+
+**An AI-powered desktop assistant built using Python and local LLM technology.**
+
+**Tech Stack:** `Python` `JavaScript` `HTML` `CSS` `Ollama` `PyAutoGUI`
+
+- 🧠 AI-based command processing using local LLMs.
+- 🎤 Voice and text-based interaction.
+- 💻 Desktop and system automation.
+- 🌐 Web-based frontend interface.
+- 🔍 Web search and information retrieval.
+- ⏰ Reminder and memory management system.
 
 ---
 
