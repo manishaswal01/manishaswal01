@@ -133,8 +133,9 @@ goal        : SDE / Software Developer Role
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=manishaswal01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishaswal01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=manishaswal01&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
+
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manishaswal01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=manishaswal01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
