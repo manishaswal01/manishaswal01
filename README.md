@@ -79,6 +79,31 @@ goal        : SDE / Software Developer Role
 ![Generative AI](https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
+## 💼 Professional Experience
+
+### 🏢 Wize Company
+
+**1. Full Stack Development, Hardware & Networking**
+
+*December 1, 2026 – Present*
+
+- 💻 Working on full-stack web development and application features.
+- ⚛️ Developing frontend interfaces and backend functionality.
+- 🔌 Working with REST APIs and database integration.
+- 🖥️ Providing hardware troubleshooting and technical support.
+- 🌐 Handling networking, LAN configuration and IT infrastructure support.
+- ⚙️ Supporting day-to-day technical operations.
+
+**2. AI Integration Intern**
+
+*April 1, 2026 – May 30, 2026*
+
+- 🤖 Worked as part of the Software Development Team.
+- 🧠 Assisted in the development and integration of AI-powered solutions across various projects.
+- 🔧 Contributed to software development and application integration.
+- 💻 Gained practical experience in development and technical implementation.
+
+---
 ## 🚀 Featured Projects
 
 <div align="center">
@@ -190,12 +215,9 @@ goal        : SDE / Software Developer Role
 
 ## 📈 Contribution Graph
 
-<div align="center">
-
-[![Manish's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=manishaswal01&theme=tokyo-night&hide_border=true)](https://github.com/manishaswal01)
-
-</div>
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=manishaswal01&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+</p>
 ---
 
 ## 💻 LeetCode Stats
