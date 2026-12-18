@@ -79,45 +79,78 @@ goal        : SDE / Software Developer Role
 ![Generative AI](https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
-
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🤖 [Jarvis– AI Desktop Assistant](https://github.com/manishaswal01/Jarvis)
-> **AI-based assistant using Python**
+### 🤖 Jarvis – AI Desktop Assistant
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/Jarvis)
 
-**Tech:** `Python` `JavaScript` `HTML` `CSS` `PyAutoGUI` `Threading` `Ollama(Local LLM)`
+**An AI-powered desktop assistant built using Python and local LLM technology.**
 
-- 🧠 AI-based command processing
-- 🎤 Voice + Text interaction
-- 🌐 Web-based frontend interface
-- 📂 File & system control automation
-- 🔍 Web search functionality
-- 💬 WhatsApp messaging automation
-- 🧾 Memory system (store & recall data)
-- ⏰ Reminder system (multi-threading based)
-  
-</td>
-<td width="50%" valign="top">
+**Tech Stack:** `Python` `JavaScript` `HTML` `CSS` `Ollama` `PyAutoGUI`
 
-### 🏆 [Attend-Pro – Full Stack Attendance Management System](https://github.com/manishaswal01/attend-pro)
-> **Attendance Management System**
+- 🧠 AI-based command processing using local LLMs.
+- 🎤 Voice and text-based interaction.
+- 💻 Desktop and system automation.
+- 🌐 Web-based frontend interface.
+- 🔍 Web search and information retrieval.
+- ⏰ Reminder and memory management system.
 
-**Tech:** `PostgreSQL` `Express.js` `React.js` `Node.js` 
+---
 
-- 👥 Designed and developed a full-stack employee attendance system using Node.js, Express.js, PostgreSQL, and React.js.
-- 🧠 Implemented secure JWT authentication and role-based access control (Admin & Employee).
-- 🚀 Built complete Employee CRUD module with backend APIs and frontend integration.
-- 🔐 Developed attendance tracking system (check-in/check-out, daily records).
-- 🐳Optimized database queries and ensured proper API error handling.
-- 📊 Followed modular architecture with separate controllers, routes, and middleware.
+### 🏆 Attend-Pro – Attendance Management System
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/attend-pro)
 
-</td>
-</tr>
-</table>
+**A full-stack employee attendance management application.**
+
+**Tech Stack:** `React.js` `Node.js` `Express.js` `PostgreSQL` `JWT`
+
+- 👥 Employee management with CRUD operations.
+- 🔐 Secure JWT authentication.
+- 👨‍💼 Role-based access control (Admin & Employee).
+- 📅 Employee check-in and check-out functionality.
+- 📊 Attendance record management.
+- ⚙️ RESTful APIs and modular backend architecture.
+
+---
+
+### 💬 WizeChat – Real-Time Chat Application
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/wizechat)
+
+**A real-time messaging application with user authentication and chat management.**
+
+**Tech Stack:** `React.js` `Node.js` `Express.js` `Socket.IO` `PostgreSQL`
+
+- 💬 Real-time messaging using Socket.IO.
+- 🔐 User authentication and authorization.
+- 👥 User and chat management.
+- 🗄️ PostgreSQL database integration.
+- ⚡ Real-time communication architecture.
+- 🛠️ REST API-based backend.
+
+---
+
+### 🍽️ Kundan's Restaurant – Restaurant Management System
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/kundans-restaurant)
+
+**A full-stack restaurant management platform with QR-based ordering and multiple staff dashboards.**
+
+**Tech Stack:** `React.js` `TypeScript` `Node.js` `Express.js` `Prisma` `PostgreSQL` `Socket.IO`
+
+- 📱 QR-based digital menu and table ordering.
+- 🍽️ Online food ordering and order tracking.
+- 👨‍💼 Admin dashboard for restaurant management.
+- 👨‍🍳 Dedicated kitchen, waiter and staff dashboards.
+- ⚡ Real-time order updates using Socket.IO.
+- 🧾 Digital billing and receipt generation.
+- ☁️ Cloudinary integration for image management.
+- 🚀 Deployed using Vercel, Render and Supabase.
+
+---
+
+</div>
+
 ---
 
 ### 💻 LeetCode Journey
