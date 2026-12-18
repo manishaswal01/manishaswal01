@@ -81,7 +81,7 @@ goal        : SDE / Software Developer Role
 ---
 ## 💼 Professional Experience
 
-### 🏢 Wize Company
+### 🏢 The Wize Company
 
 **1. Full Stack Development, Hardware & Networking**
 
@@ -205,13 +205,9 @@ goal        : SDE / Software Developer Role
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=manishaswal01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
-
-</div>
-
----
+<p align="center">
+  <img src="./trophy.svg" alt="GitHub Trophies" width="100%" />
+</p>
 
 ## 📈 Contribution Graph
 
