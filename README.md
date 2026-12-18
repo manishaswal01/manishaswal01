@@ -15,7 +15,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manishaswal01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/manish-aswal-1b2345396)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manish-aswal-1b2345396/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manishnaswal@gmail.com)
 
 </div>
@@ -26,8 +26,8 @@
 
 > *🚀 Turning ideas into real-world projects*
 
-I'm a **B.Tech student (CSE(AIML))** student at Shivalik College of Engineering, Dehradun (Expected 2027).
-**Full Stack Developer**| **AI Integration Intern**  
+I'm a **B.Tech student (CSE - AI & ML)** at Shivalik College of Engineering, Dehradun (Expected 2027).
+**Full Stack Developer | Hardware & Networking Support** 
 **Building MERN applications and AI-powered solutions for real-world problems.**
 
 ```yaml
@@ -66,9 +66,10 @@ goal        : SDE / Software Developer Role
 ### Database
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white).
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -220,21 +221,20 @@ goal        : SDE / Software Developer Role
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/manishaswal001?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/manishaswal001?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/manishaswal001/)
 
 </div>
 
 ---
 
-## 📈 Coding Activity 
+## 🎯 Current Coding Focus 
 
-<!--START_SECTION:waka--> 
 ![Code Time](https://img.shields.io/badge/Focus-DSA%20%2B%20System%20Design-blue?style=flat-square) 
 ![Languages](https://img.shields.io/badge/Primary-JavaScript%20%7C%20Python-orange?style=flat-square) 
-<!--END_SECTION:waka-->
+
 ---
 
-## 🎯 Current Goals (2025–26)
+## 🎯 Current Goals (2026–27)
 
 ```
 ✅ Strong DSA (LeetCode + GFG)
@@ -253,7 +253,7 @@ goal        : SDE / Software Developer Role
 
 **Open to internships & collaborations 🚀**
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/manish-aswal-1b2345396/) 
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manish-aswal-1b2345396/) 
 [![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manishnaswal@gmail.com) 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=manishaswal01&color=00D9FF&style=for-the-badge&label=Profile+Views)
