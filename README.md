@@ -116,6 +116,7 @@ goal        : SDE / Software Developer Role
 ---
 
 ### 💬 WizeChat – Real-Time Chat Application
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://wizechat.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/wizechat)
 
 **A real-time messaging application with user authentication and chat management.**
@@ -132,6 +133,7 @@ goal        : SDE / Software Developer Role
 ---
 
 ### 🍽️ Kundan's Restaurant – Restaurant Management System
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://kundans-restaurant.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/manishaswal01/kundans-restaurant)
 
 **A full-stack restaurant management platform with QR-based ordering and multiple staff dashboards.**
@@ -176,14 +178,35 @@ goal        : SDE / Software Developer Role
 
 ---
 
+## 🏆 GitHub Trophies
 
-## 🏆 Achievements 
+<div align="center">
 
-<div align="center"> 
-|🥇 Achievement | 📊 Result | |---|---|
-</div> 
+<img src="https://github-profile-trophy.vercel.app/?username=manishaswal01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
 
---- 
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+[![Manish's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=manishaswal01&theme=tokyo-night&hide_border=true)](https://github.com/manishaswal01)
+
+</div>
+
+---
+
+## 💻 LeetCode Stats
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/manishaswal001?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+
+</div>
+
+---
 
 ## 📈 Coding Activity 
 
