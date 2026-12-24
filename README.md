@@ -198,7 +198,7 @@ goal        : SDE / Software Developer Role
 
 <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manishaswal01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=manishaswal01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=manishaswal01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -221,7 +221,7 @@ goal        : SDE / Software Developer Role
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/manishaswal001?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/u/manishaswal001/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/manishaswal001?theme=tokyonight&font=Baloo&ext=heatmap)](https://leetcode.com/u/manishaswal001/)
 
 </div>
 
